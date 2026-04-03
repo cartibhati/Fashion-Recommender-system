@@ -127,6 +127,3 @@ Due to size constraints:
 
 ---
 
-## 👨‍💻 Author
-
-Your Name
